@@ -47,7 +47,7 @@ This repository isn't just code; it's a deep dive into the "why" and "how" of mo
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/dl-from-scratch.git
+   git clone https://github.com/Zahid-coder-17/dl-from-scratch.git
    cd dl-from-scratch
    ```
 
@@ -92,4 +92,4 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 
-**Developed with ❤️ by [Your Name]**
+**Developed with ❤️ by [Yadki Zahid Ahmed](https://github.com/Zahid-coder-17)**
